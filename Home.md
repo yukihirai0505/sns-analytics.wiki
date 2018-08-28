@@ -1,5 +1,8 @@
 Local Admin Pass
 
 ```
-d!LIiRu)lwMjj!y3Af
+id: yabaiwebyasan
+pass: xe8(lBpqPpV2SldkC$
 ```
+
+* only local test
